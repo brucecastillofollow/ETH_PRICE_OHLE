@@ -1,0 +1,31 @@
+.container {
+  max-width: 640px;
+  margin: 4rem auto;
+  padding: 1.5rem;
+  font-family: Arial, sans-serif;
+}
+
+.card {
+  margin-top: 1rem;
+  border: 1px solid #dadada;
+  border-radius: 8px;
+  padding: 1rem;
+}
+
+.count {
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin: 0.5rem 0;
+}
+
+.error {
+  color: #cc0000;
+}
+
+button {
+  margin-top: 0.5rem;
+  border: 1px solid #ddd;
+  padding: 0.5rem 0.8rem;
+  border-radius: 6px;
+  cursor: pointer;
+}

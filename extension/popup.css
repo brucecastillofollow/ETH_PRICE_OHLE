@@ -1,0 +1,33 @@
+body {
+  margin: 0;
+  width: 320px;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+h1 {
+  margin: 0 0 6px;
+  font-size: 18px;
+}
+
+input,
+button {
+  font-size: 14px;
+  padding: 8px;
+}
+
+button {
+  cursor: pointer;
+}
+
+#status,
+#currentTimestamp {
+  font-size: 12px;
+  margin: 4px 0 0;
+}

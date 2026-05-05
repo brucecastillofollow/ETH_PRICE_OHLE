@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MEXC Sender</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>MEXC Sender</h1>
+      <label for="from">FROM (UTC)</label>
+      <input id="from" type="datetime-local" />
+
+      <label for="to">TO (UTC)</label>
+      <input id="to" type="datetime-local" />
+
+      <button id="startButton" type="button">Start</button>
+
+      <p id="currentTimestamp">Current timestamp: -</p>
+      <p id="status">Status: Idle</p>
+    </main>
+
+    <script src="popup.js"></script>
+  </body>
+</html>

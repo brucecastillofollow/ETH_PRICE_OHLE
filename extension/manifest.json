@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "MEXC Candle Sender",
+  "version": "1.0.0",
+  "description": "Fetch MEXC kline data and push records to backend.",
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "permissions": []
+}
